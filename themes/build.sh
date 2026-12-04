@@ -1,5 +1,7 @@
 #! /usr/bin/env bash
 
+set -e
+
 # Check command availability
 function has_command() {
     command -v $1 >/dev/null
