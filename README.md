@@ -12,6 +12,9 @@
 A GTK theme based on the colours of [Folke's](https://github.com/folke) great theme, [Tokyonight for Neovim](https://github.com/folke/tokyonight.nvim). <br>
 It builds on [VinceLiuice's](https://github.com/vinceliuice) Awesome GTK Themes, and its icons on [Gusbemacbe's](https://github.com/gusbemacbe) [Suru Plus Icon Theme](https://github.com/gusbemacbe/suru-plus).
 
+> [!NOTE]
+> This is a maintained fork of the now-archived `Fausto-Korpsvart/Tokyonight-GTK-Theme` (originally created by Fausto-Korpsvart), forked via `imcsk8/Tokyonight-GTK-Theme`.
+
 ![Tokyonight](https://raw.githubusercontent.com/toniher/Tokyonight-GTK-Theme/master/extra/screenshots/Tokyonight.png)
 
 > [!NOTE]
@@ -54,7 +57,7 @@ sudo apt install sassc gtk2-engines-murrine
 
 ## 📁 Manual Installation
 
-- Download the [theme packs](https://www.pling.com/u/fkorpsvart) and extract them.
+- Extract a prebuilt theme pack (or build one using [CLI Installation](#-cli-installation)).
 - Move the extracted files to these paths:
   - For GTK3: move the whole theme folder to `~/.themes`.
   - For GTK4: from the theme's `gtk-4.0` folder, copy only `assets`, `gtk.css` and `gtk-dark.css` to `~/.config/gtk-4.0`, or symlink them there.
@@ -197,27 +200,10 @@ What the suffixes in the theme names mean:
 | Theme-Name-BL-LB | `Borderless` Theme and window `Legacy Buttons` |
 | Theme-Name-BL-GS | `Borderless` Theme decoration for `Gnome Shell` |
 
-## 🔗 More Neovim-Inspired GTK Themes
-
-| Neovim Colorschemes for GTK | GitHub | Pling |
-| --------------------------- | ------ | ----- |
-| Catppuccin GTK Theme | [Source](https://github.com/Fausto-Korpsvart/Catppuccin-GTK-Theme) | [Package](https://www.pling.com/p/1715554/) |
-| Everforest GTK Theme | [Source](https://github.com/Fausto-Korpsvart/Everforest-GTK-Theme) | [Package](https://www.pling.com/p/1695467/) |
-| Gruvbox GTK Theme | [Source](https://github.com/Fausto-Korpsvart/Gruvbox-GTK-Theme) | [Package](https://www.pling.com/p/1681313/) |
-| Kanagawa GTK Theme | [Source](https://github.com/Fausto-Korpsvart/Kanagawa-GKT-Theme) | [Package](https://www.pling.com/p/1810560/) |
-| Material GTK Theme | [Source](https://github.com/Fausto-Korpsvart/Material-GTK-Themes) | [Package](https://www.pling.com/p/1706139/) |
-| Nightfox GTK Theme | [Source](https://github.com/Fausto-Korpsvart/Nightfox-GTK-Theme) | [Package](https://www.pling.com/p/1929101/) |
-| Osaka GTK Theme | [Source](https://github.com/Fausto-Korpsvart/Osaka-GTK-Theme) | [Package](https://www.pling.com/p/2284009/) |
-| Rose Pine GTK Theme | [Source](https://github.com/Fausto-Korpsvart/Rose-Pine-GTK-Theme) | [Package](https://www.pling.com/p/1810530/) |
-| Tokyonight GTK Theme | [Source](https://github.com/toniher/Tokyonight-GTK-Theme) | [Package](https://www.pling.com/p/1681315/) |
-
 ## Acknowledgements
 
+Originally created and maintained by Fausto-Korpsvart (`Fausto-Korpsvart/Tokyonight-GTK-Theme`, now archived), with subsequent updates in the `imcsk8/Tokyonight-GTK-Theme` fork.<br>
 Thanks to [@telometto](https://github.com/telometto) for the alternative way to apply themes in `Flatpak`.<br>
 Thanks to [@f1yn](https://github.com/f1yn) for fixing the active and inactive borders in the new version of `Cinnamon`.<br>
 Thanks to [@eeeXun](https://github.com/eeeXun) for the hint that fixed the `MATE Desktop` window control buttons.<br>
 Thanks to [@Icy-Thought](https://github.com/Icy-Thought), [@D3vil0p3r](https://github.com/D3vil0p3r) and everyone who has packaged these themes for Nix and the AUR.
-
-## Support
-
-[![PayPal Support](https://img.shields.io/badge/Donate-PayPal-00457C?style=for-the-badge&logo=paypalColor=white)](https://www.paypal.com/donate/?hosted_button_id=LKVTXNA36FTV4)
