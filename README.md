@@ -161,7 +161,7 @@ The `icons` folder contains four icon themes based on the Suru icon set:
 | `Tokyonight-Moon` | dark blue `#394b70` |
 | `Tokyonight-Light` | blue `#7aa2f7` |
 
-`install.sh` doesn't install them. From the root of the cloned repository, copy the ones you want to `~/.icons`:
+`install.sh` doesn't install them, but it sets each installed theme's `IconTheme` to the matching one: `Tokyonight-Light` for light themes, `Tokyonight-Moon` with the `moon` tweak, and `Tokyonight-Dark` otherwise. From the root of the cloned repository, copy the ones you want to `~/.icons`:
 
 ```sh
 mkdir -p ~/.icons

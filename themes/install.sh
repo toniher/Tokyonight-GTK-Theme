@@ -115,7 +115,12 @@ install() {
 	echo "[X-GNOME-Metatheme]" >>                               						 "${THEME_DIR}/index.theme"
 	echo "GtkTheme=${2}${3}${4}${5}${6}" >>                     						 "${THEME_DIR}/index.theme"
 	echo "MetacityTheme=${2}${3}${4}${5}${6}" >>                						 "${THEME_DIR}/index.theme"
-	echo "IconTheme=Tela-circle${ELSE_DARK:-}" >>               						 "${THEME_DIR}/index.theme"
+	# Icon themes bundled in the repository's icons/ folder
+	local icon_theme='Tokyonight-Light'
+	if [[ "${color}" == '-Dark' ]]; then
+		[[ "${moon:-}" == 'true' ]] && icon_theme='Tokyonight-Moon' || icon_theme='Tokyonight-Dark'
+	fi
+	echo "IconTheme=${icon_theme}" >>              						 "${THEME_DIR}/index.theme"
 	echo "CursorTheme=${2}-cursors" >>                          						 "${THEME_DIR}/index.theme"
 	echo "ButtonLayout=close,minimize,maximize:menu" >>         						 "${THEME_DIR}/index.theme"
 
