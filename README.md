@@ -3,16 +3,16 @@
 <p align="center">
   <img alt="Linux Logo" src="https://img.shields.io/badge/OS-Linux-FCC624?style=for-the-badge&logo=linux&logoColor=yelow"/>
   <img alt="CSS Logo" src="https://img.shields.io/badge/Style-CSS-blue?style=for-the-badge&logo=css3&logoColor=blue"/>
-  <img alt="GitHub Stars" src="https://img.shields.io/github/stars/Fausto-Korpsvart/Tokyonight-GTK-Theme?&style=for-the-badge&logoColor=red" />
-  <img alt="GitHub Forks" src="https://img.shields.io/github/forks/Fausto-Korpsvart/Tokyonight-GTK-Theme?style=for-the-badge" />
-  <img alt="GitHub Issues" src="https://img.shields.io/github/issues/Fausto-Korpsvart/Tokyonight-GTK-Theme?style=for-the-badge" />
-  <img alt="GNU Licence" src='https://img.shields.io/github/license/Fausto-Korpsvart/Tokyonight-GTK-Theme?style=for-the-badge&logo=GNU&label=License&color=bd0000&logoColor=white'/>
+  <img alt="GitHub Stars" src="https://img.shields.io/github/stars/toniher/Tokyonight-GTK-Theme?&style=for-the-badge&logoColor=red" />
+  <img alt="GitHub Forks" src="https://img.shields.io/github/forks/toniher/Tokyonight-GTK-Theme?style=for-the-badge" />
+  <img alt="GitHub Issues" src="https://img.shields.io/github/issues/toniher/Tokyonight-GTK-Theme?style=for-the-badge" />
+  <img alt="GNU Licence" src='https://img.shields.io/github/license/toniher/Tokyonight-GTK-Theme?style=for-the-badge&logo=GNU&label=License&color=bd0000&logoColor=white'/>
 </p>
 
 A GTK theme based on the colours of [Folke's](https://github.com/folke) great theme, [Tokyonight for Neovim](https://github.com/folke/tokyonight.nvim). <br>
 It builds on [VinceLiuice's](https://github.com/vinceliuice) Awesome GTK Themes, and its icons on [Gusbemacbe's](https://github.com/gusbemacbe) [Suru Plus Icon Theme](https://github.com/gusbemacbe/suru-plus).
 
-![Tokyonight](https://raw.githubusercontent.com/Fausto-Korpsvart/Tokyo-Night-GTK-Theme/master/extra/screenshots/Tokyonight.png)
+![Tokyonight](https://raw.githubusercontent.com/toniher/Tokyonight-GTK-Theme/master/extra/screenshots/Tokyonight.png)
 
 > [!NOTE]
 > The theme is focused on the GNOME desktop, but supports Cinnamon, XFCE, MATE and others with generic styles.
@@ -99,7 +99,7 @@ sudo flatpak override --filesystem=xdg-config/gtk-4.0
 Clone the repository and run `install.sh` from the `themes` folder:
 
 ```sh
-git clone https://github.com/Fausto-Korpsvart/Tokyonight-GTK-Theme.git
+git clone https://github.com/toniher/Tokyonight-GTK-Theme.git
 cd Tokyonight-GTK-Theme/themes
 ./install.sh
 ```
@@ -209,7 +209,7 @@ What the suffixes in the theme names mean:
 | Nightfox GTK Theme | [Source](https://github.com/Fausto-Korpsvart/Nightfox-GTK-Theme) | [Package](https://www.pling.com/p/1929101/) |
 | Osaka GTK Theme | [Source](https://github.com/Fausto-Korpsvart/Osaka-GTK-Theme) | [Package](https://www.pling.com/p/2284009/) |
 | Rose Pine GTK Theme | [Source](https://github.com/Fausto-Korpsvart/Rose-Pine-GTK-Theme) | [Package](https://www.pling.com/p/1810530/) |
-| Tokyonight GTK Theme | [Source](https://github.com/Fausto-Korpsvart/Tokyonight-GTK-Theme) | [Package](https://www.pling.com/p/1681315/) |
+| Tokyonight GTK Theme | [Source](https://github.com/toniher/Tokyonight-GTK-Theme) | [Package](https://www.pling.com/p/1681315/) |
 
 ## Acknowledgements
 
