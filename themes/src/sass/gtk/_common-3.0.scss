@@ -3979,9 +3979,10 @@ filechooser {
  ***********/
 .sidebar {
 	border-style: none;
-	// background-color: $base;
 
 	&:not(separator) {
+		background-color: $sidebar;
+
 		@at-root %sidebar_left,
 			&:dir(ltr),
 			&.left,

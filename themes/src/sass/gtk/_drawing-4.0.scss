@@ -181,7 +181,7 @@
 	@if $t == flat-focus {
 		background-color: $overlay-focus;
 		color: $text;
-		outline: 2px solid $fill;
+		outline: 2px solid rgba($primary, 0.5);
 		outline-offset: -2px;
 	}
 

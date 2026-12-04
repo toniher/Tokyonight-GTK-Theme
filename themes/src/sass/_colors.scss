@@ -20,15 +20,27 @@
 	@return unquote("@#{$c}");
 }
 
+@function luminance($c) {
+	// WCAG relative luminance, gamma-2 approximation (libsass has no pow)
+	$r: red($c) / 255;
+	$g: green($c) / 255;
+	$b: blue($c) / 255;
+	@return 0.2126 * $r * $r + 0.7152 * $g * $g + 0.0722 * $b * $b;
+}
+
+@function contrast($a, $b) {
+	$la: luminance($a);
+	$lb: luminance($b);
+	@return (max($la, $lb) + 0.05) / (min($la, $lb) + 0.05);
+}
+
 @function on($color, $state: 'primary') {
 	// Allow 'light' or 'dark' to $color
 	@if ($color == 'light') { $color: $white; }
 	@if ($color == 'dark') 	{ $color: $black; }
 
-	// Calculate color brightness according to https://www.w3.org/TR/AERT/#color-contrast
-	$brightness: (red($color) * 299 + green($color) * 587 + blue($color) * 114) / 1000;
-
-	@if ($brightness >= 156) {
+	// Pick whichever text color gives the higher WCAG contrast
+	@if (contrast($color, $black) >= contrast($color, $white)) {
 		@if ($state == 'primary')            { @return rgba($black, 0.87); }
 		@if ($state == 'secondary')          { @return rgba($black, 0.6); }
 		@if ($state == 'disabled')           { @return rgba($black, 0.38); }
@@ -59,10 +71,8 @@
 	@if ($color == 'light') { $color: mix($white, $theme, 0%); }
 	@if ($color == 'dark') 	{ $color: mix($black, $theme, 0%); }
 
-	// Calculate color brightness according to https://www.w3.org/TR/AERT/#color-contrast
-	$brightness: (red($color) * 299 + green($color) * 587 + blue($color) * 114) / 1000;
-
-	@if ($brightness >= 156) {
+	// Pick whichever text color gives the higher WCAG contrast
+	@if (contrast($color, $theme-black) >= contrast($color, $theme-white)) {
 		@if ($state == 'primary')            { @return rgba($theme-black, 0.87); }
 		@if ($state == 'secondary')          { @return rgba($theme-black, 0.6); }
 		@if ($state == 'disabled')           { @return rgba($theme-black, 0.38); }
@@ -158,6 +168,10 @@ $base:                                  if($variant == 'light', background(c), b
 $base-alt:                              if($variant == 'light', background(d), background(h));
 $card:                                  if($variant == 'light', background(b), background(h));
 $menu:                                  if($variant == 'light', $grey-150, $grey-800);
+// Tokyo Night chrome: sidebars sit darker than the window, like the editor's side bar
+$sidebar:                               if($variant == 'light', $grey-100,
+                                        if($colorscheme == 'moon', #1f2231,
+                                        if($colorscheme == 'storm', #222436, $grey-900)));
 
 $tooltip:                               if($variant == 'dark', rgba(darken(background(f), 3%), 0.9), rgba(darken(background(h), 3%), 0.9));
 $osd:                                   mix($primary, background(f), 0%);
@@ -177,14 +191,14 @@ $entry:                                 if($variant == 'dark', on($background, s
 // Misc colors
 $chromium-tabs:                         if($variant == 'light', $grey-150, $grey-700);
 
-$link:                                  mix($blue-dark, $teal-dark, 50%);
-$link-visited:                          if($variant == 'light', $purple-dark, $purple-light);
+$link:                                  if($variant == 'light', $blue-light, mix($blue-dark, $teal-dark, 50%));
+$link-visited:                          if($variant == 'light', $purple-light, $purple-dark);
 
-$warning:                               if($variant == 'light', $yellow-dark, $yellow-light);
-$error:                                 if($variant == 'light', $red-dark, $red-light);
-$success:                               if($variant == 'light', $green-dark, $green-light);
+$warning:                               if($variant == 'light', $yellow-light, $yellow-dark);
+$error:                                 if($variant == 'light', $red-light, $red-dark);
+$success:                               if($variant == 'light', $green-light, $green-dark);
 
-$suggested:                             if($variant == 'light', $blue-dark, $blue-light);
+$suggested:                             if($variant == 'light', $blue-light, $blue-dark);
 $destructive:                           $error;
 
 $assets-color:                          $primary;

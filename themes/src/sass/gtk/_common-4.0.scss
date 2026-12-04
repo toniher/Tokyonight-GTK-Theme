@@ -114,7 +114,7 @@ gridview {
 		padding: 3px;
 
 		&:selected {
-			outline-color: $overlay-selected;
+			outline-color: rgba($primary, 0.5);
 
 			@extend %selected_items;
 		}
@@ -4987,7 +4987,7 @@ window.messagedialog {
  ***********/
 .sidebar {
 	border-style: none;
-	background-color: $base-alt;
+	background-color: $sidebar;
 
 	listview.view,
 	list {
@@ -5025,7 +5025,7 @@ stacksidebar {
 
 	list {
 		padding: $space-size;
-		background-color: $base-alt; // This should not be necessary, but the parent stacksidebar ignores background-color.
+		background-color: $sidebar; // This should not be necessary, but the parent stacksidebar ignores background-color.
 	}
 
 	row {

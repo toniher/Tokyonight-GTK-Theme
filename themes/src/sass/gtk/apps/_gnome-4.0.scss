@@ -107,7 +107,7 @@
 
 		button {
 			margin: (32px - $small-size) / 2;
-			color: on($primary);
+			color: on($base);
 
 			@extend %small-button;
 		}
@@ -121,7 +121,7 @@
 
 		button {
 			background-color: rgba($primary, 0.3);
-			color: on($primary);
+			color: on($base);
 			&:hover {
 				background-color: rgba($primary, 0.6);
 			}
